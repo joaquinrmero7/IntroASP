@@ -1,0 +1,21 @@
+﻿@model List<Beer>
+
+<h1>Cervezas</h1>
+
+<table class="table">
+<thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Marca</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var beer in Model)
+        {
+            <tr>
+                <td>@Html.DisplayFor(modelItem => beer.Name)</td>
+                <td>@Html.DisplayFor(modelItem => beer.Brand.Name)</td>
+            </tr>
+        }
+    </tbody>
+</table>
